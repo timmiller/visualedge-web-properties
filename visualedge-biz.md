@@ -71,3 +71,4 @@ Not in the sitemap and noindexed on purpose: the one-pager and the pricing sheet
 
 - Query tag `?src=` for internal and partner links: `?src=roanoke`, `?src=bio`, `?src=wfr`, `?src=fb`.
 - Full UTMs for social profile links: `?utm_source=facebook&utm_medium=social&utm_campaign=profile`.
+- **GA4 page views (`G-DB0RCYW0FV`):** the in-app route tracker is the only source of `page_view` (once on first load, once per route change). The Google tag in `index.html` is set to `send_page_view: false`, and Enhanced measurement → "Page changes based on browser history events" is off. Don't turn either back on, or page views double-count. Fixed Dec 16; GA4 traffic before Dec 16 is inflated.
