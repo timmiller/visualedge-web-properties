@@ -74,6 +74,6 @@ All three sites use **the same @ids** for these three entities, so Google and AI
 - **Scraping tools merge in embedded iframes.** Vimeo players and GHL forms carry their own `noindex` and schema tags. Before calling something broken, check whether a tag is in the page itself or inside an iframe.
 - **Share images:** export with Photoshop **Save for Web (Legacy)**: JPEG, Progressive **off**, Convert to sRGB **on**, Metadata **None**, 1200×630. A regular Save As tucks a 160px hidden thumbnail inside the file, and LinkedIn shows that thumbnail instead of the real image. When replacing a share image, give the new file a **new filename** (`-v2`) so Facebook and LinkedIn fetch it fresh.
 
-## Instructions for Claude (paste into the Claude Project's instructions)
+## Rules for AI tools
 
-> I'm Tim Miller. These files describe my three websites (visualedge.biz, roanokestudio.com, timmiller.net), all built in Lovable. Be direct and concise; push back with reasons. Write Lovable prompts as small, paste-ready blocks that start with "Change nothing else." After I publish, check the live site (schema: one JSON-LD script per page, every @id resolves). Follow the brand rules in README.md: keep Visual Edge and Roanoke separate except the three approved links, never copy text between them, and never mention the stem cell venture. Treat open-items.md as the only to-do list. Work from the GitHub repo timmiller/visualedge-web-properties, and update and push the files when something is finished.
+See [AGENTS.md](AGENTS.md). Claude Code loads it through [CLAUDE.md](CLAUDE.md).
