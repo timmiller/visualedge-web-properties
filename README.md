@@ -1,7 +1,8 @@
 # Tim Miller Web Properties: Source of Truth
 
 **Owner:** Tim Miller · **Last verified:** Dec 16, 2026
-**Live status board (Claude Doc):** https://claude.ai/artifact/2G67xbaKiw7SodtkBJYe3M
+
+This repo is the single source of truth. Any tool (Claude, Cursor, etc.) reads and updates these files here; nothing else is kept in sync.
 
 This repo documents the three live websites and the domains around them. Each site is a separate Lovable project. These files hold the facts that don't live in the code: IDs, DNS, tracking, schema rules, brand rules and what's still open.
 
@@ -46,6 +47,7 @@ All three sites use **the same @ids** for these three entities, so Google and AI
 | [open-items.md](open-items.md) | Everything still to do, in priority order |
 | [visualedge-facebook-page.md](visualedge-facebook-page.md) | Plan to rebuild the Visual Edge Facebook page |
 | [structuralintegritypod-migration.md](structuralintegritypod-migration.md) | WordPress → Lovable plan for the podcast site |
+| [archive/](archive/) | Finished Lovable prompts kept for reference |
 
 ---
 
@@ -67,10 +69,11 @@ All three sites use **the same @ids** for these three entities, so Google and AI
 
 - **Lovable prompts are small and start with "Change nothing else."** One topic per prompt.
 - **Lovable editor changes aren't live until you click Publish.**
+- Claude can work in GHL and Namecheap through the built-in browser.
 - **After every publish, check the live site.** For schema: exactly one JSON-LD script per page, no `[[` placeholders, and every `@id` referenced on a page is defined on that page.
 - **Scraping tools merge in embedded iframes.** Vimeo players and GHL forms carry their own `noindex` and schema tags. Before calling something broken, check whether a tag is in the page itself or inside an iframe.
 - **Share images:** export with Photoshop **Save for Web (Legacy)**: JPEG, Progressive **off**, Convert to sRGB **on**, Metadata **None**, 1200×630. A regular Save As tucks a 160px hidden thumbnail inside the file, and LinkedIn shows that thumbnail instead of the real image. When replacing a share image, give the new file a **new filename** (`-v2`) so Facebook and LinkedIn fetch it fresh.
 
 ## Instructions for Claude (paste into the Claude Project's instructions)
 
-> I'm Tim Miller. These files describe my three websites (visualedge.biz, roanokestudio.com, timmiller.net), all built in Lovable. Be direct and concise; push back with reasons. Write Lovable prompts as small, paste-ready blocks that start with "Change nothing else." After I publish, check the live site (schema: one JSON-LD script per page, every @id resolves). Follow the brand rules in README.md: keep Visual Edge and Roanoke separate except the three approved links, never copy text between them, and never mention the stem cell venture. Treat open-items.md as the to-do list and the Claude Doc linked in README.md as the live status board. Update both when something is finished.
+> I'm Tim Miller. These files describe my three websites (visualedge.biz, roanokestudio.com, timmiller.net), all built in Lovable. Be direct and concise; push back with reasons. Write Lovable prompts as small, paste-ready blocks that start with "Change nothing else." After I publish, check the live site (schema: one JSON-LD script per page, every @id resolves). Follow the brand rules in README.md: keep Visual Edge and Roanoke separate except the three approved links, never copy text between them, and never mention the stem cell venture. Treat open-items.md as the only to-do list. Work from the GitHub repo timmiller/visualedge-web-properties, and update and push the files when something is finished.

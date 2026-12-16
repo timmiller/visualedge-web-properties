@@ -62,7 +62,7 @@
 | Redirect | Form and calendar → `/thank-you` |
 | Consent tag | `sms opt-in` (added only when the consent box is checked) |
 | Workflows | "Roanoke Website - New Lead", "- SMS Opt-in Confirmation", "- Session Call Booked" (re-entry and multiple opportunities on) |
-| A2P | Brand Approved (Standard, Verified) · campaign C6F0XIX Verified, LOW_VOLUME |
+| A2P | Brand BNc64529… Approved (Standard, Verified) · campaign C6F0XIX Verified, LOW_VOLUME |
 | SMS rule | **Never send a contact more than 4 texts a month.** /legal promises that. |
 | Tested Dec 7 | Lead, booking, reschedule: email and SMS all delivered |
 

@@ -114,4 +114,4 @@ timmiller.net's Visual Edge entry has no `sameAs` list. Leave it that way.
 | Tim Miller Person @id | `https://visualedge.biz/#tim-miller` |
 | LinkedIn company page | https://www.linkedin.com/company/visual-edge-advertising (updated Dec 7) |
 | Shared schema file (visualedge.biz) | `src/seo/siteNodes.ts` |
-| Main handoff doc | https://claude.ai/artifact/2G67xbaKiw7SodtkBJYe3M |
+| Main reference | [README.md](README.md) in this repo |

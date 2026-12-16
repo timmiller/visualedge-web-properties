@@ -1,6 +1,6 @@
 # Open Items
 
-**As of Dec 16, 2026.** Highest priority first. Tick items off here and in the live status board.
+**As of Dec 16, 2026.** Highest priority first. This is the only to-do list. Tick items off here.
 
 ## Now
 
