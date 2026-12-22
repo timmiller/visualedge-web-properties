@@ -31,14 +31,14 @@ Meta Business Suite → Settings → Page info (or Page → Edit details).
 |---|---|
 | Name | **Visual Edge** (name changes can take a few days for Facebook to review) |
 | Category | **Video Production Service**, with **Marketing Agency** as the second category |
-| Intro / bio | The Field Report System for DFW construction and industrial firms. One shoot. Get found. Hire crews. |
+| Intro / bio | The Field Report System for DFW construction and industrial firms. Get known before the bid list. |
 | About / description | *(see below)* |
 | Website | `https://visualedge.biz/?utm_source=facebook&utm_medium=social&utm_campaign=profile` |
 | Phone | +1-817-242-4595 |
 | Email | info@visualedge.biz |
 | Location | Roanoke, TX. **Hide the street address.** Service area: Dallas–Fort Worth |
 | Hours | Leave blank or set to "By appointment" |
-| Action button | **Book Now** → `https://visualedge.biz/book?src=fb` |
+| Action button | **Contact Us** → `https://visualedge.biz/lets-talk?src=fb` |
 
 **About text** (same as LinkedIn, so the two profiles match):
 
@@ -53,7 +53,7 @@ Meta Business Suite → Settings → Page info (or Page → Edit details).
 | Asset | Spec | Source |
 |---|---|---|
 | Profile picture | 720×720 PNG, logo centered with padding (Facebook crops it to a circle) | Visual Edge logo |
-| Cover photo | **1640×624** JPEG. Keep text inside the center 1230×624, because the edges are cropped on mobile | Rebuild the jobsite share card ("One shoot. Get found. Hire crews.") at this size |
+| Cover photo | **1640×624** JPEG. Keep text inside the center 1230×624, because the edges are cropped on mobile | Rebuild the jobsite share card ("Get known before the bid list.") at this size |
 
 Export both with **Save for Web (Legacy)**: Progressive **off**, Convert to sRGB **on**, Metadata **None**. (Regular Save As tucks a 160px hidden thumbnail inside the file, which broke the LinkedIn preview.)
 
@@ -97,8 +97,8 @@ timmiller.net's Visual Edge entry has no `sameAs` list. Leave it that way.
 
 ## Step 5: Verify
 
-- [ ] Facebook page shows the new name, category, About, website, phone, email, service area and Book Now button
-- [ ] Book Now opens `visualedge.biz/book?src=fb`
+- [ ] Facebook page shows the new name, category, About, website, phone, email, service area and Contact Us button
+- [ ] Contact Us opens `visualedge.biz/lets-talk?src=fb`
 - [ ] Cover and profile images look sharp on desktop and on a phone
 - [ ] Both sites publish the `sameAs` update. Ask Claude to check the live schema on every page.
 - [ ] Facebook Sharing Debugger → **Scrape Again** on visualedge.biz

@@ -10,6 +10,17 @@
 - [ ] **Rename the AI licensing video on Vimeo** from "Get Paid for Your Company Records_720p" to "Get Paid for Your Company's Records: AI Data Licensing Explained" (matches the schema), and add the description and tags.
 - [ ] **Close ImprovMX**, or remove roanokestudio.com from it. Nothing points there anymore.
 
+## Positioning change (started Dec 22)
+
+- [ ] **Confirm the lead form works end to end:** alert, opportunity, lead email, SMS only with consent, Target Companies saved.
+- [ ] **Confirm A2P approval for the Visual Edge sub-account** before sending the follow-up text.
+- [ ] **Block holidays on the booking calendar.** Dec 24, 25 and 26 showed as open on Dec 22.
+- [ ] **Check the one-pager and pricing sheet** for the old view guarantee and filming schedule.
+- [ ] Update the LinkedIn company About text to the new message.
+- [ ] Decide on the `/lets-talk` headline. "Tell us who you want to work for" can read like a job application. Option: "Let's talk."
+- [ ] **Build the subs and vendors page** (StabilTech as proof).
+- [ ] Later: GC page, after one or two GC interviews are filmed. Copy is Version A in the Project doc `construction-bd-video-positioning.md`.
+
 ## Search
 
 - [ ] **visualedge.biz service pages** (video marketing, recruitment, safety): still "Discovered, currently not indexed." Re-requested Dec 14. Speed it up by linking each page from a LinkedIn post or blog post when its field report goes live.
@@ -18,7 +29,7 @@
 
 ## Social share images
 
-- [ ] **LinkedIn still shows a 160px card for visualedge.biz.** The live `og-image-v2.jpg` is clean, so LinkedIn is reusing its old copy. Test: inspect `visualedge.biz/services/construction-safety-video` in LinkedIn's Post Inspector. If that shows full-size, the homepage clears on its own within about 7 days.
+- [ ] **Refresh the new visualedge.biz card (`og-image-v3.jpg`)** in LinkedIn Post Inspector and Facebook Sharing Debugger.
 - [ ] **Re-export the Roanoke card** with Save for Web (Metadata None, Progressive off) → `og-image-v2.jpg`, upload it, point og:image at it, then rescrape in Facebook and LinkedIn.
 - [ ] **Re-export the timmiller.net card** the same way → `og/timmiller-og-v2.jpg`, and add `og:image:alt`: "Tim Miller, founder of Visual Edge, filming on a DFW jobsite in a hi-vis vest."
 
@@ -41,4 +52,4 @@
 
 ## Done (Dec 7–22)
 
-Schema unified across all three sites · Roanoke ↔ Visual Edge parent/child on every page · timmiller.net uses the headshot and links Roanoke · Organization sameAs trimmed to LinkedIn · sitemaps submitted for all three · 7 missing pages requested · Roanoke GHL branded domain `link.roanokestudio.com` · lead, booking and reschedule tests passed · A2P verified · Roanoke email moved to Google Workspace (MX, SPF, DKIM, DMARC) · new VE share card and homepage description · weeklyfieldreports.com and roanoke.studio redirects · AI licensing VideoObject live · podcast hero video compressed (17 MB → 1.5 MB) · VE GA4 double-counted page views fixed (`send_page_view: false`, route tracker only) · Search Console video schema alerts fixed on visualedge.biz and roanokestudio.com, live Dec 22 (full timestamps, durations, hero description, author and client roles).
+Schema unified across all three sites · Roanoke ↔ Visual Edge parent/child on every page · timmiller.net uses the headshot and links Roanoke · Organization sameAs trimmed to LinkedIn · sitemaps submitted for all three · 7 missing pages requested · Roanoke GHL branded domain `link.roanokestudio.com` · lead, booking and reschedule tests passed · A2P verified · Roanoke email moved to Google Workspace (MX, SPF, DKIM, DMARC) · new VE share card and homepage description · weeklyfieldreports.com and roanoke.studio redirects · AI licensing VideoObject live · podcast hero video compressed (17 MB → 1.5 MB) · VE GA4 double-counted page views fixed (`send_page_view: false`, route tracker only) · Search Console video schema alerts fixed on visualedge.biz and roanokestudio.com, live Dec 22 (full timestamps, durations, hero description, author and client roles) · view guarantee removed from visualedge.biz and roanokestudio.com, filming schedule set to two visits a month, new homepage message, `/lets-talk`, `/thank-you` and `/schedule` live, `/book` redirected, v3 share card, all verified Dec 22.

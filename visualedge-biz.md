@@ -2,7 +2,7 @@
 
 **Role:** The company site. Strategy, the Field Report System and services.
 **Legal entity:** Visual Edge Advertising, LLC · founded 2001 · veteran-owned
-**Platform:** Lovable · **Last verified:** Dec 16, 2026
+**Platform:** Lovable · **Last verified:** Dec 22, 2026
 
 ## Business details (NAP)
 
@@ -11,14 +11,15 @@
 | Location | Roanoke, TX (city only, no street address) |
 | Phone | +1-817-242-4595 |
 | Email | info@visualedge.biz |
-| Booking | https://visualedge.biz/book |
+| Contact form | https://visualedge.biz/lets-talk |
+| Calendar (direct link) | https://visualedge.biz/schedule |
 | ICP | DFW construction and industrial firms, $5M+ revenue |
 
-## Pages (sitemap, 12 URLs)
+## Pages (sitemap, 13 URLs)
 
 | URL | Indexed? (as of Dec 14) | Notes |
 |---|---|---|
-| `/` | ✅ | Hero: "One shoot. Get found. Hire crews." |
+| `/` | ✅ | Hero: "Your next job will come from someone who already knows you." |
 | `/field-report-system` | ✅ | Main offer page. Target for weeklyfieldreports.com |
 | `/field-reports` | ✅ | CollectionPage |
 | `/field-reports/who-owns-your-construction-company-website` | ✅ | "Playbook" article |
@@ -28,10 +29,29 @@
 | `/services/construction-safety-video` | ⏳ Discovered, not crawled | Re-requested Dec 14 |
 | `/audit` | ✅ | Free Digital Plumbing Audit |
 | `/ai-data-licensing` | ⏳ New, not yet indexed | Linked from the nav dropdown. VideoObject live Dec 16. Request indexing in Search Console. |
-| `/book` | ⏳ | GHL calendar embed |
+| `/lets-talk` | ⏳ New Dec 22 | GHL form. Every "Let's Talk" button points here |
+| `/data` | Not checked | Data review form, linked from `/ai-data-licensing` |
 | `/legal` | ⏳ | Terms, SMS terms and privacy |
 
-Not in the sitemap and noindexed on purpose: the one-pager and the pricing sheet (sales collateral).
+Not in the sitemap and noindexed on purpose: `/thank-you`, `/schedule`, the one-pager and the pricing sheet (sales collateral).
+
+`/book` redirects to `/lets-talk` and keeps the query string.
+
+## Lead capture (GHL)
+
+| Item | Value |
+|---|---|
+| Form | "Visual Edge - Let's Talk (Website)" · `V0j2sEU5jz0yjtAlQjUn` · loads from link.visualedge.biz |
+| Form redirect | `https://visualedge.biz/thank-you?src=form` (planned setting; confirm in GHL) |
+| `/thank-you` | Confirmation, optional calendar, one field report video |
+| `/schedule` | Calendar page for emails, texts and signatures. Not linked from the site |
+| Workflow | "Visual Edge Website - New Lead" (planned name; confirm in GHL) |
+
+## Positioning and offer (Dec 22, 2026)
+
+- Message: get known by the GCs and owners the client wants to work for, before the bid list. Hiring is the second benefit.
+- **No view guarantee.** Replaced by LinkedIn promotion aimed at the client's 25 target companies, two weeks per release, with a monthly report.
+- Filming: two visits a month, two videos each, one release a week.
 
 ## Schema
 
@@ -49,11 +69,11 @@ Not in the sitemap and noindexed on purpose: the one-pager and the pricing sheet
 
 | Item | Value |
 |---|---|
-| Default image | `https://visualedge.biz/og-image-v2.jpg`. Jobsite card, 1200×630, baseline JPEG, no metadata |
-| Alt text | "One shoot. Get found. Hire crews. The Field Report System for DFW construction and industrial firms, by Visual Edge." |
-| Homepage description | "One shoot. Get found. Hire crews. The Field Report System films your best work on the jobsite so DFW construction and industrial firms get found and hire faster." |
-| Facebook | Rescraped Dec 7. Shows the new card. |
-| LinkedIn | ⚠️ Still showing a 160px image (old saved copy). See open items. |
+| Default image | `https://visualedge.biz/og-image-v3.jpg`. Jobsite card, 1200×630 |
+| Alt text | "Get known before the bid list. Jobsite video for DFW construction and industrial firms, by Visual Edge." |
+| Homepage description | "Visual Edge films your crews and jobsites, then puts the videos in front of the GCs and owners you want to work for. For DFW construction and industrial firms." |
+| Facebook | Needs a rescrape for the v3 card. |
+| LinkedIn | Needs a Post Inspector run for the v3 card. See open items. |
 
 ## Search Console (domain property `sc-domain:visualedge.biz`)
 

@@ -30,7 +30,7 @@
 ## Links out
 
 - To visualedge.biz (company), roanokestudio.com (studio), structuralintegritypod.com (podcast).
-- Booking: `https://visualedge.biz/book?src=bio`.
+- Booking: `https://visualedge.biz/book?src=bio` (redirects to `/lets-talk?src=bio`).
 - Optional: one line linking to `https://visualedge.biz/ai-data-licensing?src=bio` (prompt below).
 
 ```
