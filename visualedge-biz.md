@@ -38,6 +38,8 @@ Not in the sitemap and noindexed on purpose: the one-pager and the pricing sheet
 - **Shared nodes live in one file: `src/seo/siteNodes.ts`.** WebSite, Organization, Person and the Roanoke stub render on every page from this file.
 - Each page: exactly one JSON-LD script, with its own WebPage (`<url>#webpage`), BreadcrumbList (`<url>#breadcrumb`) and its Service, FAQPage and VideoObject nodes as needed.
 - VideoObject @ids follow `<page URL>#video-<YouTube or Vimeo ID>`.
+- Homepage client videos use the role rules in [schema-entities.md](schema-entities.md#videoobject-pattern). `#video-vjczf7sWIJI` (Post-Tension Myth) was made for StabilTech and mentions Azul Custom Homes (azulcustomhomes.com), which has the same owner.
+- Video schema verified live Dec 22, 2026.
 - Homepage hero video: `https://visualedge.biz/#hero-video` (Vimeo).
 - `/ai-data-licensing` video: `#video-1254356093` (Vimeo 1254356093, 1:54, uploaded Dec 10, 2026).
 - Organization `sameAs` = **LinkedIn company page only.** Add Facebook after the page is rebuilt (see [visualedge-facebook-page.md](visualedge-facebook-page.md)).

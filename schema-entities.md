@@ -62,6 +62,20 @@ Each relationship is declared on **all three sites**.
 
 Reference it from the page's WebPage `video` property. Get the upload date and duration from YouTube (or Vimeo's oEmbed for Vimeo videos). Never guess them.
 
+- `uploadDate` must include the time and timezone offset. A date alone (`2026-12-04`) triggers two Search Console warnings.
+- Every VideoObject needs a `description`.
+
+**Who gets which role** (videos Visual Edge made for clients):
+
+| Property | Value | Meaning |
+|---|---|---|
+| `author` | `{"@id": "https://visualedge.biz/#organization"}` | Made the video |
+| `publisher` | `{"@id": "https://visualedge.biz/#organization"}` | Published it |
+| `sourceOrganization` | The client Organization | Who it was made for |
+| `mentions` | Any other company featured | Appears in it, but wasn't the client |
+
+Never put a client in `author`. An `author` without a `url` also triggers a Search Console warning.
+
 ## Check after every publish
 
 - [ ] Exactly **one** `<script type="application/ld+json">` per page

@@ -41,13 +41,14 @@
 - One @graph per page. Every reference resolves.
 - `#business` (LocalBusiness + ProfessionalService): `parentOrganization` → Visual Edge, sameAs/hasMap → Maps CID, geo, logo, priceRange, contactPoint.
 - Each page adds WebPage, BreadcrumbList, and its Service, FAQPage and VideoObject nodes.
+- Video schema on /studio and /podcast-production verified live Dec 22, 2026.
 - Visual Edge Organization `sameAs` = LinkedIn company page only.
 
 ### Videos
 
 | YouTube ID | Title | Channel | Uploaded | Used on |
 |---|---|---|---|---|
-| j9FHk92Kxt4 | Mobile Podcast Setup in an Industrial Shop \| Roanoke Studio | Tim Miller | 2026-12-04 | /studio, /podcast-production |
+| j9FHk92Kxt4 | Mobile Podcast Setup in an Industrial Shop \| Roanoke Studio | Tim Miller | 2026-12-04 (1:07) | /studio, /podcast-production |
 | l2zwZn1edfM | Why Foundations Crack in Texas (It Starts Underground), Texas Build Lab | StabilTech Soil | 2026-04-24 (24:27) | /, /podcast-production |
 | rwGZVcl9gj4 | Texas Clay vs. STX90: Stopping 15 Inches of Soil Heave (field report for StabilTech) | StabilTech Soil | 2026-02-19 (5:14) | /field-report-videos, with caption |
 

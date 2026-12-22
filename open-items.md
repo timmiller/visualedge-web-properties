@@ -1,9 +1,11 @@
 # Open Items
 
-**As of Dec 16, 2026.** Highest priority first. This is the only to-do list. Tick items off here.
+**As of Dec 22, 2026.** Highest priority first. This is the only to-do list. Tick items off here.
 
 ## Now
 
+- [ ] **Click Validate Fix in Search Console** (Videos report). visualedge.biz: missing `description`, missing `url` in `author`. roanokestudio.com: both `uploadDate` issues. The fixes are live and verified Dec 22.
+- [ ] Optional: request indexing for `visualedge.biz/`, `roanokestudio.com/studio` and `roanokestudio.com/podcast-production` so Google sees the fixes sooner.
 - [ ] **Request indexing for `visualedge.biz/ai-data-licensing`** in Search Console → URL Inspection. The page and its VideoObject are live, but Google hasn't found the page yet.
 - [ ] **Rename the AI licensing video on Vimeo** from "Get Paid for Your Company Records_720p" to "Get Paid for Your Company's Records: AI Data Licensing Explained" (matches the schema), and add the description and tags.
 - [ ] **Close ImprovMX**, or remove roanokestudio.com from it. Nothing points there anymore.
@@ -37,6 +39,6 @@
 - [ ] If the field report price moves to $7,500: update both sites the same day, and consider raising the ICP to $10M+.
 - [ ] Optional: a GHL branded link domain for SMS links if Roanoke texts start including links.
 
-## Done (Dec 7–16)
+## Done (Dec 7–22)
 
-Schema unified across all three sites · Roanoke ↔ Visual Edge parent/child on every page · timmiller.net uses the headshot and links Roanoke · Organization sameAs trimmed to LinkedIn · sitemaps submitted for all three · 7 missing pages requested · Roanoke GHL branded domain `link.roanokestudio.com` · lead, booking and reschedule tests passed · A2P verified · Roanoke email moved to Google Workspace (MX, SPF, DKIM, DMARC) · new VE share card and homepage description · weeklyfieldreports.com and roanoke.studio redirects · AI licensing VideoObject live · podcast hero video compressed (17 MB → 1.5 MB) · VE GA4 double-counted page views fixed (`send_page_view: false`, route tracker only).
+Schema unified across all three sites · Roanoke ↔ Visual Edge parent/child on every page · timmiller.net uses the headshot and links Roanoke · Organization sameAs trimmed to LinkedIn · sitemaps submitted for all three · 7 missing pages requested · Roanoke GHL branded domain `link.roanokestudio.com` · lead, booking and reschedule tests passed · A2P verified · Roanoke email moved to Google Workspace (MX, SPF, DKIM, DMARC) · new VE share card and homepage description · weeklyfieldreports.com and roanoke.studio redirects · AI licensing VideoObject live · podcast hero video compressed (17 MB → 1.5 MB) · VE GA4 double-counted page views fixed (`send_page_view: false`, route tracker only) · Search Console video schema alerts fixed on visualedge.biz and roanokestudio.com, live Dec 22 (full timestamps, durations, hero description, author and client roles).
