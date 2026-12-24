@@ -43,20 +43,21 @@
 Move structuralintegritypod.com to Lovable as a Visual Edge property. Build: `structural-sound-bytes.lovable.app`. Facts and reasons: [structuralintegritypod-migration.md](structuralintegritypod-migration.md). Do these in order.
 
 **Decide**
-- [ ] Episode URLs: keep the old `/podcast/<slug>/` paths (recommended) or move to `/episodes/`.
+- [x] Episode URLs: use `/episodes/<slug>`, with 301 redirects from the 6 old `/podcast/` addresses.
 - [ ] Audio feed: is the show on Apple or Spotify, or YouTube only?
 - [ ] Should the podcast site link to Roanoke Studio? Default is no.
 
 **Fix before the domain moves**
-- [ ] Upgrade the Lovable project from React + Vite to TanStack Start, and retest every page.
-- [ ] Make all 6 old episode URLs work on the new build. They currently return the 404 page.
-- [ ] Add a real `/sitemap.xml` (it currently shows the 404 page) and `/llms.txt`.
-- [ ] Remove the default canonical and Open Graph tags from `index.html`. Episode pages carry two sets, and one points to the homepage.
+- [x] Upgrade the Lovable project (published and rechecked Dec 24: homepage, /episodes, one episode).
+- [ ] 301-redirect all 6 old `/podcast/` URLs to their `/episodes/` pages, with and without the trailing slash. They currently return 404.
+- [ ] Add `/sitemap.xml` and `/llms.txt`. Both return 404.
+- [x] One canonical and one set of Open Graph tags per page (fixed by the upgrade).
 - [ ] Add the shared schema to every page: PodcastSeries, WebSite, Visual Edge, Tim. The homepage has none.
 - [ ] Rebuild the episode schema: @ids, full VideoObject, breadcrumbs, Visual Edge as publisher.
 - [ ] Write descriptions for the 5 episodes without one (all but Tom Hoover).
 - [ ] Put transcripts in the page HTML. They load only after a click.
-- [ ] Fix the dates. The page shows one day earlier than the schema (Jan 14 vs Jan 15). Check against YouTube.
+- [x] Episode page date matches the schema (fixed by the upgrade).
+- [ ] Add a top menu: Episodes, Be a Guest, Contact.
 - [ ] One H1 per episode page. There are two now.
 - [ ] Host bio: "Founder of Visual Edge," not "Growth Partner at Visual Edge Advertising."
 - [ ] Add a legal page (or link to visualedge.biz/legal) and a contact link. The guest form collects data.

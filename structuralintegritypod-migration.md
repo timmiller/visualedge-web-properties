@@ -15,7 +15,7 @@ The to-do list is in [open-items.md](open-items.md#podcast-site). This file hold
 | YouTube | @StructuralIntegrityPod |
 | Linked from | timmiller.net (PodcastSeries schema and link), visualedge.biz footer |
 
-### Episode URLs (keep these exact paths)
+### Old episode URLs (redirect these)
 
 ```
 /podcast/the-computer-said-it-was-fine-it-wasnt-civil-engineering-reality/
@@ -26,11 +26,11 @@ The to-do list is in [open-items.md](open-items.md#podcast-site). This file hold
 /podcast/roofing-integrity-and-business-growth/
 ```
 
-Matching the paths, including the trailing slash, means no redirects are needed and no search history is lost.
+Decided Dec 24: the new site uses `/episodes/<slug>`. Each old path gets a 301 to its match in the table below. The new site strips trailing slashes, so redirects must handle both forms.
 
 ## New build (checked Dec 24, 2026)
 
-`https://structural-sound-bytes.lovable.app` · React + Vite, content drawn by JavaScript · episodes stored in the Lovable Cloud database (`episodes` table) · routes: `/`, `/episodes`, `/episodes/:slug`
+`https://structural-sound-bytes.lovable.app` · upgraded and republished Dec 24 · episodes stored in the Lovable Cloud database (`episodes` table) · routes: `/`, `/episodes`, `/episodes/:slug`
 
 | Old path under `/podcast/` | New path under `/episodes/` | YouTube ID |
 |---|---|---|
@@ -60,7 +60,7 @@ No record exists for `www`, `_dmarc` or `google._domainkey`.
 2. **Pull the content:** episode titles, descriptions, guest names, YouTube IDs and show notes from the six pages.
 3. **Build in Lovable** on the temporary URL:
    - Homepage: show intro, hero video, latest episodes, subscribe links, a "Be a guest" call to action
-   - `/podcast/<slug>/` for each episode: embedded YouTube video, summary, guest, key points, transcript or FAQ
+   - `/episodes/<slug>` for each episode: embedded YouTube video, summary, guest, key points, transcript or FAQ
    - `/about` (host: Tim Miller), `/guest`, and a legal page if a form collects data
 4. **Schema:**
    - `PodcastSeries` with `@id` `https://structuralintegritypod.com/#podcast` (already live on timmiller.net), author/host → `https://visualedge.biz/#tim-miller` (the same Person @id)
@@ -68,7 +68,7 @@ No record exists for `www`, `_dmarc` or `google._domainkey`.
    - Include a Person stub for Tim (same @id) so references resolve on every page
    - Visual Edge as `publisher` (one link, not a brand merge). **Not `subOrganization`:** the podcast is a show, not a company
 5. **Hero video:** use the compressed files (below) with a poster image and autoplay muted loop.
-6. **Before switching DNS:** compare the old and new sitemaps, check all 6 URLs resolve, and set up GA4 and the OG image (Save for Web export).
+6. **Before switching DNS:** compare the old and new sitemaps, check all 6 old URLs redirect in one step, and set up GA4 and the OG image (Save for Web export).
 7. **Switch DNS** to Lovable. Keep any email records as they are.
 8. **After:** submit `sitemap.xml` in Search Console, request indexing for the homepage and all 6 episodes, and update the podcast's site link on timmiller.net if it changed.
 
