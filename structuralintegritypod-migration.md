@@ -1,6 +1,8 @@
 # structuralintegritypod.com: WordPress → Lovable
 
-**Status:** Planned · **Assessed:** Dec 7, 2026
+**Status:** New build published on a temporary URL, domain not moved · **Last verified:** Dec 24, 2026
+
+The to-do list is in [open-items.md](open-items.md#podcast-site). This file holds the facts.
 
 ## Current site
 
@@ -26,6 +28,32 @@
 
 Matching the paths, including the trailing slash, means no redirects are needed and no search history is lost.
 
+## New build (checked Dec 24, 2026)
+
+`https://structural-sound-bytes.lovable.app` · React + Vite, content drawn by JavaScript · episodes stored in the Lovable Cloud database (`episodes` table) · routes: `/`, `/episodes`, `/episodes/:slug`
+
+| Old path under `/podcast/` | New path under `/episodes/` | YouTube ID |
+|---|---|---|
+| `the-computer-said-it-was-fine-it-wasnt-civil-engineering-reality` | `computer-said-it-was-fine-civil-engineering-reality` | K0v-z41t75Q |
+| `the-cios-blueprint-for-private-equity-and-real-estate-development` | `cio-private-equity-real-estate-development` | 6vRf1kwZlP4 |
+| `high-tech-leak-detection-the-power-of-aerial-thermal-roofing-inspections` | `commercial-roofing-thermal-drone-inspections-cole-miller` | wCN-6Fqr08Q |
+| `building-a-foundation-construction-culture-and-the-value-of-time` | `david-abbott-structural-integrity-construction-relationships` | 9oBrqMxdx0s |
+| `the-5-year-assumption-method-real-estate-investing-and-va-loan-strategies-with-andrew` | `5-year-assumption-method-real-estate-investing-va-loan-strategies` | XR3kwVkIgQw |
+| `roofing-integrity-and-business-growth` | `roofing-integrity-business-growth` | jxQkClNe3eI |
+
+Guest form (GHL, link.visualedge.biz): new build `21nD1KK0K96rt1WVcRZW`. The WordPress Contact link uses `4yrPOLzHqIrsgqPVlD9q`.
+
+### DNS before the move (Cloudflare nameservers)
+
+| Type | Host | Value |
+|---|---|---|
+| A | `@` | 209.87.149.103 (WordPress; use this to roll back) |
+| MX | `@` | Google: aspmx.l.google.com (1), alt1 and alt2 (5), alt3 and alt4 (10) |
+| TXT | `@` | `v=spf1 include:_spf.google.com ~all` |
+| TXT | `@` | google-site-verification=QND8JIPX92RXhaXUhd9DwW_n4f6LfbA4JOd7M12yTx8 |
+
+No record exists for `www`, `_dmarc` or `google._domainkey`.
+
 ## Plan
 
 1. **Confirm the feed host:** Spotify for Creators, another host, or YouTube only. Write it down here.
@@ -35,10 +63,10 @@ Matching the paths, including the trailing slash, means no redirects are needed 
    - `/podcast/<slug>/` for each episode: embedded YouTube video, summary, guest, key points, transcript or FAQ
    - `/about` (host: Tim Miller), `/guest`, and a legal page if a form collects data
 4. **Schema:**
-   - `PodcastSeries` with `@id` `https://structuralintegritypod.com/#series`, author/host → `https://visualedge.biz/#tim-miller` (the same Person @id)
-   - Each episode: `PodcastEpisode` + `VideoObject`, `partOfSeries` → `#series`
+   - `PodcastSeries` with `@id` `https://structuralintegritypod.com/#podcast` (already live on timmiller.net), author/host → `https://visualedge.biz/#tim-miller` (the same Person @id)
+   - Each episode: `PodcastEpisode` + `VideoObject`, `partOfSeries` → `#podcast`
    - Include a Person stub for Tim (same @id) so references resolve on every page
-   - Visual Edge as `publisher` or `productionCompany` (one link, not a brand merge)
+   - Visual Edge as `publisher` (one link, not a brand merge). **Not `subOrganization`:** the podcast is a show, not a company
 5. **Hero video:** use the compressed files (below) with a poster image and autoplay muted loop.
 6. **Before switching DNS:** compare the old and new sitemaps, check all 6 URLs resolve, and set up GA4 and the OG image (Save for Web export).
 7. **Switch DNS** to Lovable. Keep any email records as they are.

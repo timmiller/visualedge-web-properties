@@ -1,6 +1,6 @@
 # Open Items
 
-**As of Dec 22, 2026.** Highest priority first. This is the only to-do list. Tick items off here.
+**As of Dec 24, 2026.** Highest priority first. This is the only to-do list. Tick items off here.
 
 ## Now
 
@@ -40,7 +40,41 @@
 
 ## Podcast site
 
-- [ ] **Move structuralintegritypod.com to Lovable.** See [structuralintegritypod-migration.md](structuralintegritypod-migration.md).
+Move structuralintegritypod.com to Lovable as a Visual Edge property. Build: `structural-sound-bytes.lovable.app`. Facts and reasons: [structuralintegritypod-migration.md](structuralintegritypod-migration.md). Do these in order.
+
+**Decide**
+- [ ] Episode URLs: keep the old `/podcast/<slug>/` paths (recommended) or move to `/episodes/`.
+- [ ] Audio feed: is the show on Apple or Spotify, or YouTube only?
+- [ ] Should the podcast site link to Roanoke Studio? Default is no.
+
+**Fix before the domain moves**
+- [ ] Upgrade the Lovable project from React + Vite to TanStack Start, and retest every page.
+- [ ] Make all 6 old episode URLs work on the new build. They currently return the 404 page.
+- [ ] Add a real `/sitemap.xml` (it currently shows the 404 page) and `/llms.txt`.
+- [ ] Remove the default canonical and Open Graph tags from `index.html`. Episode pages carry two sets, and one points to the homepage.
+- [ ] Add the shared schema to every page: PodcastSeries, WebSite, Visual Edge, Tim. The homepage has none.
+- [ ] Rebuild the episode schema: @ids, full VideoObject, breadcrumbs, Visual Edge as publisher.
+- [ ] Write descriptions for the 5 episodes without one (all but Tom Hoover).
+- [ ] Put transcripts in the page HTML. They load only after a click.
+- [ ] Fix the dates. The page shows one day earlier than the schema (Jan 14 vs Jan 15). Check against YouTube.
+- [ ] One H1 per episode page. There are two now.
+- [ ] Host bio: "Founder of Visual Edge," not "Growth Partner at Visual Edge Advertising."
+- [ ] Add a legal page (or link to visualedge.biz/legal) and a contact link. The guest form collects data.
+- [ ] Test the Be a Guest form end to end in GHL.
+- [ ] Add GA4, counting page views once per route.
+- [ ] Add the compressed hero video, and a share card exported with Save for Web.
+
+**Move the domain (Cloudflare)**
+- [ ] Back up the WordPress site and media. Keep the hosting for 30 days.
+- [ ] Connect the root and `www` in Lovable, then replace only the root A record. Leave MX, SPF and the Google verification record alone.
+- [ ] Check all 6 episode URLs, http, https and www, and that email still arrives.
+
+**Connect it to the family**
+- [ ] visualedge.biz: add the PodcastSeries node to `src/seo/siteNodes.ts` with `publisher` → Visual Edge.
+- [ ] timmiller.net: add `publisher` → Visual Edge to its existing PodcastSeries node.
+- [ ] Search Console: add the domain property, submit the sitemap, request indexing for the homepage and 6 episodes.
+- [ ] Add DMARC, and turn on Google DKIM if this domain sends email.
+- [ ] Write `structuralintegritypod-com.md`, and update README.md, schema-entities.md and dns-email-domains.md.
 
 ## Later
 
