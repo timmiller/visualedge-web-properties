@@ -11,7 +11,7 @@ The to-do list is in [open-items.md](open-items.md#podcast-site). This file hold
 | Platform | WordPress + Elementor |
 | Pages | Homepage + 6 episode pages (`podcast` post type) |
 | Junk in the sitemap | `/sample-page/` and `/hello-world/` (WordPress defaults). **Don't rebuild these.** |
-| Podcast RSS | **Not served by WordPress.** `/feed/podcast/` returns 404. Confirm where Apple and Spotify pull the feed from before changing DNS. |
+| Podcast RSS | **Not served by WordPress.** `/feed/podcast/` returns 404. There is no audio feed: the show is YouTube only (confirmed Dec 24), so the DNS move can't break one. |
 | YouTube | @StructuralIntegrityPod |
 | Linked from | timmiller.net (PodcastSeries schema and link), visualedge.biz footer |
 
@@ -56,7 +56,7 @@ No record exists for `www`, `_dmarc` or `google._domainkey`.
 
 ## Plan
 
-1. **Confirm the feed host:** Spotify for Creators, another host, or YouTube only. Write it down here.
+1. ~~Confirm the feed host~~ Done: YouTube only, no RSS feed.
 2. **Pull the content:** episode titles, descriptions, guest names, YouTube IDs and show notes from the six pages.
 3. **Build in Lovable** on the temporary URL:
    - Homepage: show intro, hero video, latest episodes, subscribe links, a "Be a guest" call to action
@@ -95,6 +95,6 @@ Use <video autoplay muted loop playsinline preload="metadata" poster="/pod-hero-
 
 ## Open questions
 
-- [ ] Where is the RSS feed hosted?
+- [x] Where is the RSS feed hosted? Nowhere. YouTube only.
 - [ ] Is a guest application form wanted, and if so, does it go through GHL?
 - [ ] Is each episode's page also its Day 2 blog post (Field Report System workflow)?

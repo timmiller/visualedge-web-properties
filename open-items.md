@@ -44,7 +44,7 @@ Move structuralintegritypod.com to Lovable as a Visual Edge property. Build: `st
 
 **Decide**
 - [x] Episode URLs: use `/episodes/<slug>`, with 301 redirects from the 6 old `/podcast/` addresses.
-- [ ] Audio feed: is the show on Apple or Spotify, or YouTube only?
+- [x] Audio feed: none. YouTube only until the show gets traction (Dec 24).
 - [ ] Should the podcast site link to Roanoke Studio? Default is no.
 
 **Fix before the domain moves**
@@ -79,6 +79,7 @@ Move structuralintegritypod.com to Lovable as a Visual Edge property. Build: `st
 
 ## Later
 
+- [ ] Podcast: add an audio feed (Apple, Spotify) once the YouTube show has traction.
 - [ ] Give `generate_lead` a value in GA4 (average deal value × close rate) once the $500/mo paid push starts.
 - [ ] Register `videoLocation` as a custom dimension in Roanoke's GA4 property.
 - [ ] Add Google Tag Manager only when Meta or LinkedIn pixels are added.
