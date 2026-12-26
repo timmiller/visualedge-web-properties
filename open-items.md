@@ -1,6 +1,6 @@
 # Open Items
 
-**As of Dec 24, 2026.** Highest priority first. This is the only to-do list. Tick items off here.
+**As of Dec 26, 2026.** Highest priority first. This is the only to-do list. Tick items off here.
 
 ## Now
 
@@ -49,21 +49,24 @@ Move structuralintegritypod.com to Lovable as a Visual Edge property. Build: `st
 
 **Fix before the domain moves**
 - [x] Upgrade the Lovable project (published and rechecked Dec 24: homepage, /episodes, one episode).
-- [ ] 301-redirect all 6 old `/podcast/` URLs to their `/episodes/` pages, with and without the trailing slash. They currently return 404.
-- [ ] Add `/sitemap.xml` and `/llms.txt`. Both return 404.
+- [x] All 6 old `/podcast/` URLs (with trailing slash) land on the right `/episodes/` page (checked Dec 26). Confirm the status is 301, and the no-slash form, after the domain moves.
+- [x] `/sitemap.xml` live with 8 URLs (Dec 26).
+- [ ] Add `/llms.txt`. It returns 404.
 - [x] One canonical and one set of Open Graph tags per page (fixed by the upgrade).
-- [ ] Add the shared schema to every page: PodcastSeries, WebSite, Visual Edge, Tim. The homepage has none.
-- [ ] Rebuild the episode schema: @ids, full VideoObject, breadcrumbs, Visual Edge as publisher.
+- [x] Shared schema on every page: one script, every @id resolves (checked 8 pages, Dec 26).
+- [ ] Finish the episode schema: @ids, breadcrumbs, and full VideoObject (name, description, uploadDate, duration).
 - [ ] Write descriptions for the 5 episodes without one (all but Tom Hoover).
 - [ ] Put transcripts in the page HTML. They load only after a click.
 - [x] Episode page date matches the schema (fixed by the upgrade).
 - [ ] Add a top menu: Episodes, Be a Guest, Contact.
 - [ ] One H1 per episode page. There are two now.
 - [ ] Host bio: "Founder of Visual Edge," not "Growth Partner at Visual Edge Advertising."
-- [ ] Add a legal page (or link to visualedge.biz/legal) and a contact link. The guest form collects data.
-- [ ] Test the Be a Guest form end to end in GHL.
+- [ ] Add Privacy, Terms and Contact links to the footer. The guest form already links to visualedge.biz/legal.
+- [ ] **Fix the Be a Guest form in GHL:** no email field; the placeholders show Tim's name, a phone number and his company; one checkbox covers both terms and texts. Then test it end to end.
 - [ ] Add GA4, counting page views once per route.
-- [ ] Add the compressed hero video, and a share card exported with Save for Web.
+- [ ] Add a 1200×630 share card (current image is 1280×1280) with alt text. Optional: the compressed hero video.
+- [ ] Load the homepage episode list with the page. It appears only after JavaScript runs.
+- [ ] Fix the Mike Eyman quote: "our Cat" should be "RCAT."
 
 **Move the domain (Cloudflare)**
 - [ ] Back up the WordPress site and media. Keep the hosting for 30 days.

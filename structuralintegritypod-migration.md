@@ -1,6 +1,6 @@
 # structuralintegritypod.com: WordPress → Lovable
 
-**Status:** New build published on a temporary URL, domain not moved · **Last verified:** Dec 24, 2026
+**Status:** New build published on a temporary URL, domain not moved · **Last verified:** Dec 26, 2026
 
 The to-do list is in [open-items.md](open-items.md#podcast-site). This file holds the facts.
 
