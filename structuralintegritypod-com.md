@@ -1,0 +1,25 @@
+# structuralintegritypod.com
+
+**Role:** The Structural Integrity Podcast, hosted by Tim Miller. A show published by Visual Edge, not a division.
+**Platform:** Lovable (`structural-sound-bytes.lovable.app`) · live since Dec 28, 2026 · **Last verified:** Dec 28, 2026
+
+## Pages
+
+| URL | Notes |
+|---|---|
+| `/` | Homepage |
+| `/episodes` | All episodes |
+| `/episodes/<slug>` | 6 episodes, stored in the Lovable Cloud `episodes` table |
+| `/podcast/<old-slug>` | Redirects from WordPress. Map: [structuralintegritypod-migration.md](structuralintegritypod-migration.md) |
+| `/sitemap.xml` | 8 URLs, built from the episodes table |
+
+- YouTube only (@StructuralIntegrityPod). No audio feed.
+- Guest form: GHL `21nD1KK0K96rt1WVcRZW`, loads from link.visualedge.biz.
+- Privacy and Terms link to visualedge.biz/legal.
+- No link to Roanoke Studio.
+
+## Schema
+
+One JSON-LD script per page with PodcastSeries (`#podcast`), WebSite (`#website`), Visual Edge and Tim. Episode pages add PodcastEpisode. Shared rules: [schema-entities.md](schema-entities.md).
+
+DNS: [dns-email-domains.md](dns-email-domains.md).

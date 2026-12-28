@@ -4,19 +4,18 @@
 
 This repo is the single source of truth. Any tool (Claude, Cursor, etc.) reads and updates these files here; nothing else is kept in sync.
 
-This repo documents the three live websites and the domains around them. Each site is a separate Lovable project. These files hold the facts that don't live in the code: IDs, DNS, tracking, schema rules, brand rules and what's still open.
+This repo documents the four live websites and the domains around them. Each site is a separate Lovable project. These files hold the facts that don't live in the code: IDs, DNS, tracking, schema rules, brand rules and what's still open.
 
 ---
 
-## The three sites
+## The sites
 
 | Site | Role | Platform | Doc |
 |---|---|---|---|
 | **visualedge.biz** | The company. Strategy and the Field Report System. | Lovable | [visualedge-biz.md](visualedge-biz.md) |
 | **roanokestudio.com** | Production division. The barn studio in Roanoke, TX, and on-site shoots. | Lovable | [roanokestudio-com.md](roanokestudio-com.md) |
 | **timmiller.net** | Tim's personal profile and bio. | Lovable | [timmiller-net.md](timmiller-net.md) |
-
-Coming next: **structuralintegritypod.com**, moving from WordPress to Lovable. See [structuralintegritypod-migration.md](structuralintegritypod-migration.md).
+| **structuralintegritypod.com** | The podcast. A show published by Visual Edge. | Lovable | [structuralintegritypod-com.md](structuralintegritypod-com.md) |
 
 ## How they connect
 
@@ -46,7 +45,7 @@ All three sites use **the same @ids** for these three entities, so Google and AI
 | [dns-email-domains.md](dns-email-domains.md) | DNS for each domain, the email setup, GHL branded domain, spare-domain redirects |
 | [open-items.md](open-items.md) | Everything still to do, in priority order |
 | [visualedge-facebook-page.md](visualedge-facebook-page.md) | Plan to rebuild the Visual Edge Facebook page |
-| [structuralintegritypod-migration.md](structuralintegritypod-migration.md) | WordPress → Lovable plan for the podcast site |
+| [structuralintegritypod-migration.md](structuralintegritypod-migration.md) | WordPress → Lovable history and redirect map for the podcast site |
 | [archive/](archive/) | Finished Lovable prompts kept for reference |
 
 ---

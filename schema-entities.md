@@ -11,6 +11,10 @@ The three sites describe the same three entities with the **same @ids**. That's 
 | `https://visualedge.biz/#tim-miller` | Tim Miller | Person | timmiller.net (Person `url`) |
 | `https://roanokestudio.com/#business` | Roanoke Studio | LocalBusiness + ProfessionalService | roanokestudio.com |
 | `https://roanokestudio.com/#website` | Roanoke website | WebSite | roanokestudio.com |
+| `https://structuralintegritypod.com/#podcast` | Structural Integrity Podcast | PodcastSeries | structuralintegritypod.com |
+| `https://structuralintegritypod.com/#website` | Podcast website | WebSite | structuralintegritypod.com |
+
+The podcast connects through `publisher` → Visual Edge and `author` → Tim. Never `subOrganization`: it's a show, not a company. It doesn't reference Roanoke.
 
 ## Relationships
 

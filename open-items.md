@@ -1,6 +1,6 @@
 # Open Items
 
-**As of Dec 26, 2026.** Highest priority first. This is the only to-do list. Tick items off here.
+**As of Dec 28, 2026.** Highest priority first. This is the only to-do list. Tick items off here.
 
 ## Now
 
@@ -40,7 +40,7 @@
 
 ## Podcast site
 
-Move structuralintegritypod.com to Lovable as a Visual Edge property. Build: `structural-sound-bytes.lovable.app`. Facts and reasons: [structuralintegritypod-migration.md](structuralintegritypod-migration.md). Do these in order.
+**Live on Lovable since Dec 28, 2026.** Facts: [structuralintegritypod-com.md](structuralintegritypod-com.md). Migration history: [structuralintegritypod-migration.md](structuralintegritypod-migration.md).
 
 **Decide**
 - [x] Episode URLs: use `/episodes/<slug>`, with 301 redirects from the 6 old `/podcast/` addresses.
@@ -56,29 +56,30 @@ Move structuralintegritypod.com to Lovable as a Visual Edge property. Build: `st
 - [x] Shared schema on every page: one script, every @id resolves (checked 8 pages, Dec 26).
 - [ ] Finish the episode schema: @ids, breadcrumbs, and full VideoObject (name, description, uploadDate, duration).
 - [ ] Write descriptions for the 5 episodes without one (all but Tom Hoover).
-- [ ] Put transcripts in the page HTML. They load only after a click.
+- [x] Transcripts are in the page HTML.
 - [x] Episode page date matches the schema (fixed by the upgrade).
-- [ ] Add a top menu: Episodes, Be a Guest, Contact.
-- [ ] One H1 per episode page. There are two now.
-- [ ] Host bio: "Founder of Visual Edge," not "Growth Partner at Visual Edge Advertising."
-- [ ] Add Privacy, Terms and Contact links to the footer. The guest form already links to visualedge.biz/legal.
-- [ ] **Fix the Be a Guest form in GHL:** no email field; the placeholders show Tim's name, a phone number and his company; one checkbox covers both terms and texts. Then test it end to end.
+- [x] Top menu: Episodes, Be a Guest, Contact.
+- [x] One H1 per episode page.
+- [x] Host bio says Founder.
+- [x] Footer links: Privacy, Terms, Contact.
+- [ ] Be a Guest form: email field and placeholders fixed Dec 28. Still to do: make texting its own optional checkbox, then submit a test and confirm it reaches GHL.
 - [ ] Add GA4, counting page views once per route.
 - [ ] Add a 1200×630 share card (current image is 1280×1280) with alt text. Optional: the compressed hero video.
-- [ ] Load the homepage episode list with the page. It appears only after JavaScript runs.
+- [x] Homepage episode list.
 - [ ] Fix the Mike Eyman quote: "our Cat" should be "RCAT."
 
 **Move the domain (Cloudflare)**
-- [ ] Back up the WordPress site and media. Keep the hosting for 30 days.
-- [ ] Connect the root and `www` in Lovable, then replace only the root A record. Leave MX, SPF and the Google verification record alone.
-- [ ] Check all 6 episode URLs, http, https and www, and that email still arrives.
+- [ ] Confirm the WordPress backup exists. Cancel that hosting no earlier than Jan 27, 2027.
+- [x] Root and `www` connected; email records untouched (Dec 28).
+- [x] http, www and all 6 old URLs land on the right https pages (Dec 28).
+- [ ] Send a test email to this domain, if it's used for email.
 
 **Connect it to the family**
 - [ ] visualedge.biz: add the PodcastSeries node to `src/seo/siteNodes.ts` with `publisher` → Visual Edge.
 - [ ] timmiller.net: add `publisher` → Visual Edge to its existing PodcastSeries node.
 - [ ] Search Console: add the domain property, submit the sitemap, request indexing for the homepage and 6 episodes.
 - [ ] Add DMARC, and turn on Google DKIM if this domain sends email.
-- [ ] Write `structuralintegritypod-com.md`, and update README.md, schema-entities.md and dns-email-domains.md.
+- [x] Repo docs updated.
 
 ## Later
 

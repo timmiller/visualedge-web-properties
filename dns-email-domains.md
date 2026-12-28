@@ -58,6 +58,18 @@
 - Site on Lovable. http → https 301 is working.
 - Search Console domain property `sc-domain:timmiller.net`.
 
+## structuralintegritypod.com (Cloudflare, all records DNS only)
+
+| Type | Host | Value | Purpose |
+|---|---|---|---|
+| A | `@` and `www` | 185.158.133.1 | Lovable |
+| TXT | `_lovable` and `_lovable.www` | lovable_verify=… | Lovable verification |
+| MX | `@` | Google: aspmx.l.google.com (1), alt1 and alt2 (5), alt3 and alt4 (10) | Email |
+| TXT | `@` | `v=spf1 include:_spf.google.com ~all` | SPF |
+| TXT | `@` | google-site-verification=QND8J… | Google |
+
+Verified Dec 28, 2026. No DMARC or Google DKIM record. **Website rollback:** `@` A → 209.87.149.103 (WordPress).
+
 ## Spare domains (redirects only, no sites)
 
 | Domain | Where | Setup | Goes to |
