@@ -63,7 +63,8 @@
 - [x] Host bio says Founder.
 - [x] Footer links: Privacy, Terms, Contact.
 - [ ] Be a Guest form: email field and placeholders fixed Dec 28. Still to do: make texting its own optional checkbox, then submit a test and confirm it reaches GHL.
-- [ ] Add GA4, counting page views once per route.
+- [x] GA4 live through Tag Manager (verified Dec 28).
+- [ ] Track guest form submissions as a GA4 `generate_lead` event. The form is in an iframe, so GA4 can't see it submit.
 - [ ] Add a 1200×630 share card (current image is 1280×1280) with alt text. Optional: the compressed hero video.
 - [x] Homepage episode list.
 - [ ] Fix the Mike Eyman quote: "our Cat" should be "RCAT."
@@ -75,9 +76,10 @@
 - [ ] Send a test email to this domain, if it's used for email.
 
 **Connect it to the family**
-- [ ] visualedge.biz: add the PodcastSeries node to `src/seo/siteNodes.ts` with `publisher` → Visual Edge.
-- [ ] timmiller.net: add `publisher` → Visual Edge to its existing PodcastSeries node.
-- [ ] Search Console: add the domain property, submit the sitemap, request indexing for the homepage and 6 episodes.
+- [x] visualedge.biz: PodcastSeries node with `publisher` → Visual Edge (verified Dec 28).
+- [x] timmiller.net: `publisher` → Visual Edge on PodcastSeries (verified Dec 28).
+- [x] Search Console property set up and linked to GA4 (per Tim, Dec 28).
+- [ ] Search Console: confirm the sitemap is submitted, and request indexing for the homepage and 6 episodes.
 - [ ] Add DMARC, and turn on Google DKIM if this domain sends email.
 - [x] Repo docs updated.
 

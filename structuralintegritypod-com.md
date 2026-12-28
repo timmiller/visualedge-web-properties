@@ -22,4 +22,12 @@
 
 One JSON-LD script per page with PodcastSeries (`#podcast`), WebSite (`#website`), Visual Edge and Tim. Episode pages add PodcastEpisode. Shared rules: [schema-entities.md](schema-entities.md).
 
+## Tracking
+
+| Item | Value |
+|---|---|
+| Tag Manager | `GTM-598F7L7B` |
+| GA4 | `G-ENESPQTYEM`, loaded by Tag Manager. Enhanced measurement counts page changes, so don't add a separate route tracker or page views double-count |
+| Search Console | Domain property, linked to GA4 |
+
 DNS: [dns-email-domains.md](dns-email-domains.md).
