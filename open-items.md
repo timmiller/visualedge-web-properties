@@ -54,7 +54,7 @@
 - [ ] Add `/llms.txt`. It returns 404.
 - [x] One canonical and one set of Open Graph tags per page (fixed by the upgrade).
 - [x] Shared schema on every page: one script, every @id resolves (checked 8 pages, Dec 26).
-- [ ] Finish the episode schema: @ids, breadcrumbs, and full VideoObject (name, description, uploadDate, duration).
+- [ ] Parked by Tim Dec 28: finish the episode schema with @ids, breadcrumbs, and full VideoObject (upload dates and durations from YouTube).
 - [x] Episode descriptions written; spot-checked live on 2 of 5 (Dec 28).
 - [x] Transcripts are in the page HTML.
 - [x] Episode page date matches the schema (fixed by the upgrade).
@@ -66,7 +66,9 @@
 - [x] GA4 live through Tag Manager (verified Dec 28).
 - [ ] Track guest form submissions as a GA4 `generate_lead` event. The form is in an iframe, so GA4 can't see it submit.
 - [x] Share card `/images/si-podcast-og-v1.jpg` live with alt text on `/` and `/episodes` (Dec 28).
-- [ ] Run the homepage through LinkedIn Post Inspector and Facebook Sharing Debugger.
+- [x] LinkedIn Post Inspector picks up the new card, title and full-width layout (Dec 28).
+- [ ] Paste the homepage link into a LinkedIn draft and check the image is sharp. If it is, drop the Roanoke and timmiller.net re-exports under "Social share images."
+- [ ] Run the homepage through Facebook Sharing Debugger.
 - [ ] Optional: the compressed hero video.
 - [x] Homepage episode list.
 - [x] Mike Eyman quote (RCAT) and Cole Miller (guest, not host) corrected.

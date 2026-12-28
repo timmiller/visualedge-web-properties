@@ -71,7 +71,7 @@ All three sites use **the same @ids** for these three entities, so Google and AI
 - Claude can work in GHL and Namecheap through the built-in browser.
 - **After every publish, check the live site.** For schema: exactly one JSON-LD script per page, no `[[` placeholders, and every `@id` referenced on a page is defined on that page.
 - **Scraping tools merge in embedded iframes.** Vimeo players and GHL forms carry their own `noindex` and schema tags. Before calling something broken, check whether a tag is in the page itself or inside an iframe.
-- **Share images:** export with Photoshop **Save for Web (Legacy)**: JPEG, Progressive **off**, Convert to sRGB **on**, Metadata **None**, 1200×630. A regular Save As tucks a 160px hidden thumbnail inside the file, and LinkedIn shows that thumbnail instead of the real image. When replacing a share image, give the new file a **new filename** (`-v2`) so Facebook and LinkedIn fetch it fresh.
+- **Share images:** export with Photoshop **Save for Web (Legacy)**: JPEG, Progressive **off**, Convert to sRGB **on**, Metadata **None**, 1200×630. A regular Save As tucks a 160px hidden thumbnail inside the file, which we blamed for LinkedIn's 160px preview. **Unproven (Dec 28):** Post Inspector showed the same ~160px preview for the podcast card, which has no hidden thumbnail. Check a real LinkedIn post draft before re-exporting anything for this reason. When replacing a share image, give the new file a **new filename** (`-v2`) so Facebook and LinkedIn fetch it fresh.
 
 ## Rules for AI tools
 
