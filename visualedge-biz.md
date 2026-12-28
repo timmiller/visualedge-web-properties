@@ -35,6 +35,8 @@
 
 Not in the sitemap and noindexed on purpose: `/thank-you`, `/schedule`, the one-pager and the pricing sheet (sales collateral).
 
+`/llms.txt`: plain-text summary for AI tools, rewritten Dec 28. Update it by hand when services or the main message change. No pricing in it, on purpose.
+
 `/book` redirects to `/lets-talk` and keeps the query string.
 
 ## Lead capture (GHL)
