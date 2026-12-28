@@ -55,7 +55,7 @@
 - [x] One canonical and one set of Open Graph tags per page (fixed by the upgrade).
 - [x] Shared schema on every page: one script, every @id resolves (checked 8 pages, Dec 26).
 - [ ] Finish the episode schema: @ids, breadcrumbs, and full VideoObject (name, description, uploadDate, duration).
-- [ ] Write descriptions for the 5 episodes without one (all but Tom Hoover).
+- [x] Episode descriptions written; spot-checked live on 2 of 5 (Dec 28).
 - [x] Transcripts are in the page HTML.
 - [x] Episode page date matches the schema (fixed by the upgrade).
 - [x] Top menu: Episodes, Be a Guest, Contact.
@@ -65,9 +65,11 @@
 - [ ] Be a Guest form: email field and placeholders fixed Dec 28. Still to do: make texting its own optional checkbox, then submit a test and confirm it reaches GHL.
 - [x] GA4 live through Tag Manager (verified Dec 28).
 - [ ] Track guest form submissions as a GA4 `generate_lead` event. The form is in an iframe, so GA4 can't see it submit.
-- [ ] Add a 1200×630 share card (current image is 1280×1280) with alt text. Optional: the compressed hero video.
+- [x] Share card `/images/si-podcast-og-v1.jpg` live with alt text on `/` and `/episodes` (Dec 28).
+- [ ] Run the homepage through LinkedIn Post Inspector and Facebook Sharing Debugger.
+- [ ] Optional: the compressed hero video.
 - [x] Homepage episode list.
-- [ ] Fix the Mike Eyman quote: "our Cat" should be "RCAT."
+- [x] Mike Eyman quote (RCAT) and Cole Miller (guest, not host) corrected.
 
 **Move the domain (Cloudflare)**
 - [ ] Confirm the WordPress backup exists. Cancel that hosting no earlier than Jan 27, 2027.

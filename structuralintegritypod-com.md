@@ -22,6 +22,12 @@
 
 One JSON-LD script per page with PodcastSeries (`#podcast`), WebSite (`#website`), Visual Edge and Tim. Episode pages add PodcastEpisode. Shared rules: [schema-entities.md](schema-entities.md).
 
+## Social share
+
+- `/` and `/episodes`: `/images/si-podcast-og-v1.jpg`, 1200×630, baseline JPEG, no hidden thumbnail.
+- Episode pages: their YouTube thumbnails.
+- Alt text: "Tim Miller interviewing a guest on hay bales inside a steel barn for the Structural Integrity Podcast."
+
 ## Tracking
 
 | Item | Value |
