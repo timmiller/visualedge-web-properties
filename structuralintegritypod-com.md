@@ -12,6 +12,7 @@
 | `/episodes/<slug>` | 6 episodes, stored in the Lovable Cloud `episodes` table |
 | `/podcast/<old-slug>` | Redirects from WordPress. Map: [structuralintegritypod-migration.md](structuralintegritypod-migration.md) |
 | `/sitemap.xml` | 8 URLs, built from the episodes table |
+| `/llms.txt` | Plain-text summary for AI tools, built from the episodes table |
 
 - YouTube only (@StructuralIntegrityPod). No audio feed.
 - Guest form: GHL `21nD1KK0K96rt1WVcRZW`, loads from link.visualedge.biz.

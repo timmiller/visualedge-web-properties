@@ -51,7 +51,9 @@
 - [x] Upgrade the Lovable project (published and rechecked Dec 24: homepage, /episodes, one episode).
 - [x] All 6 old `/podcast/` URLs (with trailing slash) land on the right `/episodes/` page (checked Dec 26). Confirm the status is 301, and the no-slash form, after the domain moves.
 - [x] `/sitemap.xml` live with 8 URLs (Dec 26).
-- [ ] Add `/llms.txt`. It returns 404.
+- [x] `/llms.txt` live, built from the episodes table (verified Dec 28).
+- [ ] visualedge.biz `/llms.txt` is outdated (old "Get found" message, "Growth Partner," tim@ email, missing pages). Replace it.
+- [ ] Optional: roanokestudio.com has no `/llms.txt`. If added, write its own copy.
 - [x] One canonical and one set of Open Graph tags per page (fixed by the upgrade).
 - [x] Shared schema on every page: one script, every @id resolves (checked 8 pages, Dec 26).
 - [x] Episode schema finished: VideoObject, WebPage and breadcrumbs, verified on all 6 pages (Dec 28).
