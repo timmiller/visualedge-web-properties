@@ -26,6 +26,8 @@
 | `/contact` | ✅ |
 | `/legal` | ✅ |
 
+`/llms.txt`: plain-text summary for AI tools, live Dec 28. Update it by hand when services or studio details change. No pricing in it, on purpose.
+
 `/thank-you` is noindexed and left out of the sitemap. `/privacy-policy` and `/sms-terms-of-service` redirect to `/legal`.
 
 ## Code locations (Lovable)

@@ -53,7 +53,8 @@
 - [x] `/sitemap.xml` live with 8 URLs (Dec 26).
 - [x] `/llms.txt` live, built from the episodes table (verified Dec 28).
 - [x] visualedge.biz `/llms.txt` rewritten to match the Dec 22 message (verified Dec 28).
-- [ ] roanokestudio.com `/llms.txt`: prompt written Dec 28, waiting on publish.
+- [x] roanokestudio.com `/llms.txt` live (verified Dec 28). All four sites now have one.
+- [ ] Optional: in timmiller.net `/llms.txt`, change the booking link from `/book?src=bio` to `/lets-talk?src=bio`. The old link still redirects.
 - [x] One canonical and one set of Open Graph tags per page (fixed by the upgrade).
 - [x] Shared schema on every page: one script, every @id resolves (checked 8 pages, Dec 26).
 - [x] Episode schema finished: VideoObject, WebPage and breadcrumbs, verified on all 6 pages (Dec 28).
