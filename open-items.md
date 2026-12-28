@@ -62,9 +62,9 @@
 - [x] One H1 per episode page.
 - [x] Host bio says Founder.
 - [x] Footer links: Privacy, Terms, Contact.
-- [ ] Be a Guest form: email field and placeholders fixed Dec 28. Still to do: make texting its own optional checkbox, then submit a test and confirm it reaches GHL.
+- [x] Be a Guest form: fields, separate text consent and test submission done (per Tim, Dec 28).
 - [x] GA4 live through Tag Manager (verified Dec 28).
-- [ ] Track guest form submissions as a GA4 `generate_lead` event. The form is in an iframe, so GA4 can't see it submit.
+- [ ] Deferred by Tim Dec 28: track guest form submissions as a GA4 `generate_lead` event. The form is in an iframe, so GA4 can't see it submit. Likely fix: a thank-you page.
 - [x] Share card `/images/si-podcast-og-v1.jpg` live with alt text on `/` and `/episodes` (Dec 28).
 - [x] LinkedIn Post Inspector picks up the new card, title and full-width layout (Dec 28).
 - [ ] Paste the homepage link into a LinkedIn draft and check the image is sharp. If it is, drop the Roanoke and timmiller.net re-exports under "Social share images."
