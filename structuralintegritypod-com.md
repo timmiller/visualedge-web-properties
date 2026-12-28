@@ -20,7 +20,15 @@
 
 ## Schema
 
-One JSON-LD script per page with PodcastSeries (`#podcast`), WebSite (`#website`), Visual Edge and Tim. Episode pages add PodcastEpisode. Shared rules: [schema-entities.md](schema-entities.md).
+One JSON-LD script per page with PodcastSeries (`#podcast`), WebSite (`#website`), Visual Edge and Tim. Episode pages add PodcastEpisode (`#episode`), VideoObject (`#video-<YouTube ID>`), WebPage (`#webpage`) and BreadcrumbList (`#breadcrumb`). Shared rules: [schema-entities.md](schema-entities.md).
+
+### Adding an episode
+
+Fill in these fields in the `episodes` table. If any is empty, the page gets no VideoObject.
+
+- `description`: one or two sentences, about 150 characters
+- `video_uploaded_at`: YouTube's upload time with its offset, e.g. `2026-03-29T13:15:00-07:00`
+- `video_duration`: e.g. `PT28M35S`
 
 ## Social share
 

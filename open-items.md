@@ -54,7 +54,7 @@
 - [ ] Add `/llms.txt`. It returns 404.
 - [x] One canonical and one set of Open Graph tags per page (fixed by the upgrade).
 - [x] Shared schema on every page: one script, every @id resolves (checked 8 pages, Dec 26).
-- [ ] Parked by Tim Dec 28: finish the episode schema with @ids, breadcrumbs, and full VideoObject (upload dates and durations from YouTube).
+- [x] Episode schema finished: VideoObject, WebPage and breadcrumbs, verified on all 6 pages (Dec 28).
 - [x] Episode descriptions written; spot-checked live on 2 of 5 (Dec 28).
 - [x] Transcripts are in the page HTML.
 - [x] Episode page date matches the schema (fixed by the upgrade).
